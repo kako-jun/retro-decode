@@ -139,7 +139,6 @@ browser-extension/
 
 ## 🔗 リンク
 
-- **Web版デコーダ**: https://kako-jun.github.io/retro-decode/
 - **GitHubリポジトリ**: https://github.com/kako-jun/retro-decode
 - **研究成果**: [ultimate-achievement-2025-07-07.md](../docs/ultimate-achievement-2025-07-07.md)
 

@@ -122,7 +122,7 @@
       </div>
       <div class="stack-item">
         <h4>デプロイ</h4>
-        <p>GitHub Pages（静的サイト）</p>
+        <p>静的サイト</p>
       </div>
       <div class="stack-item">
         <h4>WASM対応</h4>
